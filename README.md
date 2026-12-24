@@ -17,7 +17,7 @@ I'm a full-stack developer who builds AI-powered web applications — from learn
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,react,nextjs,tailwind,redux,mui,nodejs,express,spring,mongodb,postgres,redis,docker,kubernetes,git,github,vite,vercel&perline=10" alt="TypeScript, JavaScript, Java, React, Next.js, Tailwind CSS, Redux, MUI, Node.js, Express, Spring, MongoDB, PostgreSQL, Redis, Docker, Kubernetes, Git, GitHub, Vite, Vercel" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,tailwind,redux,mui,nodejs,express,spring,mongodb,postgres,redis,docker,kubernetes,git,github,vite,vercel&perline=11" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Tailwind CSS, Redux, MUI, Node.js, Express, Spring, MongoDB, PostgreSQL, Redis, Docker, Kubernetes, Git, GitHub, Vite, Vercel" />
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ I'm a full-stack developer who builds AI-powered web applications — from learn
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ishrz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Shaykh Ahamad's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ishrz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&hide=stars,issues,contribs" alt="Shaykh Ahamad's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ishrz&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 </p>
 
