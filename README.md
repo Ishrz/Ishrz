@@ -34,7 +34,7 @@ I'm a full-stack developer who builds AI-powered web applications — from learn
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ishrz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&hide=stars,issues,contribs" alt="Shaykh Ahamad's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ishrz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&hide=stars,issues,contribs&show=prs_merged,prs_merged_percentage" alt="Shaykh Ahamad's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ishrz&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 </p>
 
@@ -43,6 +43,7 @@ I'm a full-stack developer who builds AI-powered web applications — from learn
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2FIshrz%3Fy%3Dlast&query=%24.total.lastYear&label=Contributions%20(last%20year)&color=70a5fd&style=for-the-badge&logo=github" alt="Contributions in the last year" />
   <img src="https://komarev.com/ghpvc/?username=Ishrz&label=Profile%20views&color=70a5fd&style=for-the-badge" alt="Profile views" />
 </p>
 
